@@ -1,0 +1,20 @@
+{
+  "name": "cbr-soap-integration",
+  "version": "1.0.0",
+  "description": "SOAP client and server for accessing Central Bank of Russia data",
+  "main": "proxy-server.js",
+  "scripts": {
+    "start": "node proxy-server.js",
+    "client": "node user-client.js",
+    "test": "node user-client.js"
+  },
+  "keywords": ["SOAP", "CBR", "currencies"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "soap": "^0.12.0",
+    "express": "^4.18.2",
+    "xml2js": "^0.6.0",
+    "axios": "^1.4.0"
+  }
+}
